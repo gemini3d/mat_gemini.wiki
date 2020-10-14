@@ -5,7 +5,8 @@ Example: a group research share directory like "/projects/iono/".
 
 ## Prerequisites
 
-An essential aspect of MatGemini is the ability to install a complex, diverse open-source software stack spanning the C, Fortran and Matlab languages without further user intervention, assuming the user has [minimum requirements](minimum-requirements)
+An essential aspect of MatGemini is the ability to install a complex, diverse open-source software stack spanning the C, Fortran and Matlab languages without further user intervention, assuming the user has 
+[minimum requirements](https://github.com/gemini3d/GEMINI-docs/wiki/minimum-requirements).
 
 The other necessary libraries and packages will automatically download, compile and install upon first Matlab commands issued from the "mat_gemini/" directory:
 
